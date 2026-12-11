@@ -1,0 +1,47 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "LDPMRandomFields.jl: Spatially correlated random fields for Lattice Discrete Particle Models"
+type: software
+authors:
+  - family-names: Hasan
+    given-names: Md Khairul
+    email: mdkhairul.hasan@ucf.edu
+    affiliation: University of Central Florida
+version: 0.1.0
+license: MIT
+keywords:
+  - Julia
+  - random fields
+  - Gaussian process
+  - Cholesky decomposition
+  - LDPM
+  - concrete
+  - fracture mechanics
+references:
+  - type: article
+    title: "Stochastic lattice discrete particle modeling of fracture in pervious concrete"
+    authors:
+      - family-names: Fascetti
+        given-names: Alessandro
+      - family-names: Ichimaru
+        given-names: Sonoko
+      - family-names: Bolander
+        given-names: John E.
+    journal: "Computer-Aided Civil and Infrastructure Engineering"
+    volume: 37
+    issue: 14
+    start: 1788
+    end: 1808
+    year: 2022
+    doi: 10.1111/mice.12816
+  - type: article
+    title: "GaussianRandomFields.jl: A Julia package to generate and sample from Gaussian random fields"
+    authors:
+      - family-names: Robbe
+        given-names: Pieterjan
+    journal: "Journal of Open Source Software"
+    volume: 8
+    issue: 89
+    start: 5595
+    year: 2023
+    doi: 10.21105/joss.05595
